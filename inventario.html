@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>🏀 Sport</h2>
+        <ul>
+            <li><a href="dashboard.html">Inicio</a></li>
+            <li><a href="usuarios.html">Usuarios</a></li>
+            <li class="active"><a href="inventario.html">Inventario</a></li>
+            <li><a href="reportes.html">Reportes</a></li>
+            <li><a href="index.html">Cerrar sesión</a></li>
+        </ul>
+    </aside>
+
+    <!-- Contenido -->
+    <main class="content">
+        <h1>Gestión de Inventario</h1>
+
+        <!-- Botón decorativo -->
+        <button class="btn-add">+ Agregar Producto</button>
+
+        <!-- Tabla estática -->
+        <table class="tabla">
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Categoría</th>
+                    <th>Cantidad</th>
+                    <th>Precio</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Balón de Básquet</td>
+                    <td>Deportes</td>
+                    <td>50</td>
+                    <td>$25</td>
+                    <td>
+                        <button class="btn-edit">Editar</button>
+                        <button class="btn-delete">Eliminar</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Zapatos Deportivos</td>
+                    <td>Calzado</td>
+                    <td>30</td>
+                    <td>$145</td>
+                    <td>
+                        <button class="btn-edit">Editar</button>
+                        <button class="btn-delete">Eliminar</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Camiseta Equipo</td>
+                    <td>Ropa</td>
+                    <td>100</td>
+                    <td>$250</td>
+                    <td>
+                        <button class="btn-edit">Editar</button>
+                        <button class="btn-delete">Eliminar</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+    </main>
+
+</div>
+
+</body>
+</html>
